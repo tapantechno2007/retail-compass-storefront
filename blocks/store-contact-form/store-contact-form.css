@@ -1,0 +1,27 @@
+.store-contact-form-block {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.store-contact-form label {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 13px;
+}
+
+.store-contact-form input,
+.store-contact-form textarea {
+  display: block;
+  width: 100%;
+  margin-top: 4px;
+  padding: 8px;
+}
+
+.store-contact-form-status {
+  font-size: 13px;
+  color: var(--color-neutral-600, #555);
+}
+
+.store-contact-form-empty {
+  color: var(--color-neutral-600, #555);
+}

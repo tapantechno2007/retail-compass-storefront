@@ -52,6 +52,9 @@ import {
  * - Directive introduced upstream: https://github.com/adobe/aem-boilerplate/pull/641
  * - Trusted Types API: https://developer.mozilla.org/en-US/docs/Web/API/Trusted_Types_API
  */
+window.retailCompassConfig = {
+  actionsBaseUrl: 'https://3117813-storelocator-stage.adobeioruntime.net/api/v1/web/retail-compass/',
+};
 if (window.trustedTypes && window.trustedTypes.createPolicy) {
   const innerTT = window.trustedTypes.createPolicy('tt-inner', {
     createHTML: (s) => s, // avoid stack overflow
